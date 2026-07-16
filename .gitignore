@@ -1,0 +1,16 @@
+# Local Netlify folder
+.netlify
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS and Xcode user state
+.DS_Store
+DerivedData/
+**/xcuserdata/
